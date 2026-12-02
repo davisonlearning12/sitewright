@@ -5,6 +5,9 @@ https://davisonlearning12.github.io/sitewright/index.html
 Have a look at a test site made with Sitewright. 
 https://davisonlearning12.github.io/test_site/index.html
 
+An up to date but undergoing testing version.
+https://davisonlearning12.github.io/sitewright/next.html
+
 Before you start: you need a free GitHub account. If you don’t have one, sign up at github.com.
 
 1. Create a home for your site. On GitHub, click the + at the top right, then New repository. Give it a short name, such as my-site, choose Public, and click Create repository.
